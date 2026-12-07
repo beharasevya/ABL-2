@@ -1,102 +1,96 @@
+
 body {
     margin: 0;
-    font-family: Arial, sans-serif;
+    font-family: Arial;
     background-color: #f4f4f4;
 }
 
 header {
-    background-color: #172554;
+    background-color: navy;
     color: white;
-    padding: 20px;
+    padding: 15px;
     display: flex;
     justify-content: space-between;
     align-items: center;
 }
 
+nav {
+    display: flex;
+    gap: 20px;
+}
+
 nav a {
     color: white;
     text-decoration: none;
-    margin: 12px;
-    font-size: 16px;
 }
 
 nav a:hover {
-    color: #facc15;
+    color: yellow;
 }
-
 
 .home {
-    background-color: #2563eb;
-    color: white;
+    background-color: skyblue;
     text-align: center;
-    padding: 80px 20px;
-}
-
-.home h2 {
-    font-size: 35px;
-}
-
-.home p {
-    font-size: 20px;
+    padding: 50px;
 }
 
 .btn {
-    display: inline-block;
-    background-color: #facc15;
-    color: #172554;
+    background-color: orange;
+    color: white;
     padding: 10px 20px;
     text-decoration: none;
-    border-radius: 5px;
-    margin-top: 10px;
 }
 
 .btn:hover {
-    background-color: orange;
+    background-color: red;
 }
-
 
 #events {
     text-align: center;
-    padding: 40px 20px;
+    padding: 30px;
 }
 
 .event-container {
-    display: flex;
-    justify-content: center;
-    gap: 25px;
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
 }
 
 .event {
     background-color: white;
-    width: 250px;
     padding: 20px;
     border-radius: 10px;
-    box-shadow: 0 2px 8px gray;
+    box-shadow: 2px 2px 5px gray;
 }
 
-.event h3 {
-    color: #1d4ed8;
+.event:hover {
+    background-color: lightyellow;
 }
-
 
 #about {
-    background-color: white;
+    background-color: lightblue;
     text-align: center;
-    padding: 40px;
+    padding: 30px;
 }
-
 
 #contact {
-    background-color: #dbeafe;
     text-align: center;
-    padding: 35px;
+    padding: 30px;
 }
 
-
 footer {
-    background-color: #172554;
+    background-color: navy;
     color: white;
     text-align: center;
-    padding: 15px;
+    padding: 10px;
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+    }
+
+    .event-container {
+        grid-template-columns: 1fr;
+    }
 }

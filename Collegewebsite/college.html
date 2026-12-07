@@ -6,65 +6,157 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
     <header>
         <h1>DR.RVR NRI College Events</h1>
 
         <nav>
             <a href="#home">Home</a>
             <a href="#events">Events</a>
+            <a href="#register">Register</a>
             <a href="#about">About</a>
             <a href="#contact">Contact</a>
         </nav>
     </header>
+
     <section id="home" class="home">
         <h2>Welcome to College Events</h2>
         <p>Discover, Participate and Celebrate!</p>
+        <p>Join us and make your college life more exciting.</p>
         <a href="#events" class="btn">Explore Events</a>
     </section>
+
     <section id="events">
-        <h2>Upcoming Events</h2>
+        <h2>Upcoming College Events</h2>
 
         <div class="event-container">
 
             <div class="event">
                 <h3>Annual College Fest</h3>
                 <p>Date: 15 January 2027</p>
-                <p>Enjoy music, dance and fun activities.</p>
-                <a href="#contact" class="btn">Register</a>
+                <p>Enjoy music, dance, games and cultural activities.</p>
+                <p>Venue: College Auditorium</p>
+                <a href="#register" class="btn">Register</a>
             </div>
 
             <div class="event">
                 <h3>Technical Symposium</h3>
                 <p>Date: 20 January 2027</p>
-                <p>Show your skills through technical events.</p>
-                <a href="#contact" class="btn">Register</a>
+                <p>Show your technical skills and innovative ideas.</p>
+                <p>Venue: Seminar Hall</p>
+                <a href="#register" class="btn">Register</a>
             </div>
 
             <div class="event">
                 <h3>Sports Meet</h3>
                 <p>Date: 25 January 2027</p>
-                <p>Participate in exciting sports competitions.</p>
-                <a href="#contact" class="btn">Register</a>
+                <p>Participate in exciting indoor and outdoor games.</p>
+                <p>Venue: College Ground</p>
+                <a href="#register" class="btn">Register</a>
+            </div>
+
+            <div class="event">
+                <h3>Dance Competition</h3>
+                <p>Date: 28 January 2027</p>
+                <p>Show your dancing talent on the stage.</p>
+                <p>Venue: Main Stage</p>
+                <a href="#register" class="btn">Register</a>
+            </div>
+
+            <div class="event">
+                <h3>Photography Contest</h3>
+                <p>Date: 2 February 2027</p>
+                <p>Capture beautiful moments through your camera.</p>
+                <p>Venue: College Campus</p>
+                <a href="#register" class="btn">Register</a>
+            </div>
+
+            <div class="event">
+                <h3>Quiz Competition</h3>
+                <p>Date: 5 February 2027</p>
+                <p>Test your knowledge and win exciting prizes.</p>
+                <p>Venue: Classroom Block</p>
+                <a href="#register" class="btn">Register</a>
             </div>
 
         </div>
     </section>
+
+    <section id="register">
+        <h2>Event Registration Form</h2>
+
+        <form action="#" method="post">
+
+            <label>Student Name:</label>
+            <input type="text" name="studentname"
+            placeholder="Enter your name" required>
+
+            <label>Roll Number:</label>
+            <input type="text" name="rollnumber"
+            placeholder="Enter your roll number" required>
+
+            <label>Email:</label>
+            <input type="email" name="email"
+            placeholder="Enter your email" required>
+
+            <label>Department:</label>
+            <select name="department" required>
+                <option value="">Select Department</option>
+                <option>CSE</option>
+                <option>AIML</option>
+                <option>ECE</option>
+                <option>EEE</option>
+                <option>IT</option>
+                <option>MECH</option>
+            </select>
+
+            <label>Select Event:</label>
+            <select name="event" required>
+                <option value="">Choose an Event</option>
+                <option>Annual College Fest</option>
+                <option>Technical Symposium</option>
+                <option>Sports Meet</option>
+                <option>Dance Competition</option>
+                <option>Photography Contest</option>
+                <option>Quiz Competition</option>
+            </select>
+
+            <label>Phone Number:</label>
+            <input type="tel" name="phone"
+            placeholder="Enter phone number" required>
+
+            <label>Message:</label>
+            <textarea name="message"
+            placeholder="Enter your message"></textarea>
+
+            <button type="submit">Submit Registration</button>
+
+            <button type="reset">Clear Form</button>
+
+        </form>
+    </section>
+
     <section id="about">
         <h2>About Us</h2>
         <p>
             Our College Event Management Website helps students
-            explore upcoming events, participate in activities
-            and enjoy their college life.
+            explore upcoming events and participate in different
+            college activities. It provides information about
+            cultural programs, technical events and sports
+            competitions in one place.
         </p>
     </section>
+
     <section id="contact">
         <h2>Contact Us</h2>
-        <p>Email: events@abccollege.com</p>
+        <p>Email: events@nricollege.com</p>
         <p>Phone: 9876543210</p>
+        <p>Address: NRI College Campus, Andhra Pradesh</p>
     </section>
 
     <footer>
-        <p>© 2027 DR.RVR NRI College Events. All Rights Reserved.</p>
+        <p>© 2027 NRI College Events. All Rights Reserved.</p>
+        <p>Designed using HTML and CSS</p>
     </footer>
 
 </body>

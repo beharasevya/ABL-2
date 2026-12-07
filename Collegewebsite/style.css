@@ -1,0 +1,102 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+header {
+    background-color: #172554;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 12px;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #facc15;
+}
+
+
+.home {
+    background-color: #2563eb;
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.home h2 {
+    font-size: 35px;
+}
+
+.home p {
+    font-size: 20px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #facc15;
+    color: #172554;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.btn:hover {
+    background-color: orange;
+}
+
+
+#events {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.event-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.event {
+    background-color: white;
+    width: 250px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px gray;
+}
+
+.event h3 {
+    color: #1d4ed8;
+}
+
+
+#about {
+    background-color: white;
+    text-align: center;
+    padding: 40px;
+}
+
+
+#contact {
+    background-color: #dbeafe;
+    text-align: center;
+    padding: 35px;
+}
+
+
+footer {
+    background-color: #172554;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
